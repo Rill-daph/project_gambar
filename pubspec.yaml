@@ -20,7 +20,7 @@ flutter:
   uses-material-design: true
   
   assets:
-    - asset/japaneese.jpg
+    - assets/japaneese.jpg
   #  - images/a_dot_ham.jpeg
   # fonts:
   #   - family: Schyler

@@ -14,19 +14,13 @@ class gambar extends StatelessWidget {
           child: Column(
             children: [
               Expanded(
-                child: Container(
-                    width: double.infinity,
-                    child: Image.asset(
-                      'asset/japaneese.jpg',
-                      fit: BoxFit.cover,
-                    )),
-              ),
-              Expanded(
-                child: Container(
-                  width: double.infinity,
-                  color: Colors.amber,
+                  child: Container(
+                width: double.infinity,
+                child: Image.asset(
+                  "assets/japaneese.jpg",
+                  fit: BoxFit.cover,
                 ),
-              )
+              )),
             ],
           ),
         ),
